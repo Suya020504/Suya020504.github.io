@@ -44,7 +44,7 @@ I analyze tourism, safety, and welfare data, grounded in mathematics and food & 
 
 ## 수상 (21건)
 - 2026.11.25 최우수상 · Next Market · LOTTE AX CHALLENGE 2026 (롯데지주 · 롯데웰푸드 (OpenAI 협력))
-- 2026.11.20 장려상 · 농촌진흥청장상 · 농산물 소득조사 데이터 분석 · 2026 농산물 소득조사·농식품 소비정보 데이터 활용 아이디어 경진대회 (농산물 소득조사 부문) (농촌진흥청)
+- 2026.11.20 장려상 · 농촌진흥청장상 · 농산물 소득조사 데이터 분석 · 2026 농산물 소득조사·농식품 소비정보 데이터 활용 아이디어 경진대회 (농산물 소득조사 부문) (농촌진흥청) — 근거: https://www.youngnong.co.kr/news/articleView.html?idxno=72162
 - 2026.11.10 입선 · 말잇다 · VOICE MATE · 2026 장애인 분야 해커톤 「장애 플러스 기술」 (교육부 · 한국장애인재단) — 근거: https://www.kfpd.org/52/120
 - 2026.11.06 장려상 · 대한지역사회영양학회장상 · 간 맞춤표 · 2026 국가표준식품성분DB 활용 아이디어 공모전 (농촌진흥청 국립식량과학원 · 대한지역사회영양학회) — 근거: https://koscom.or.kr/main/sub.html?Mode=view&boardID=www26&num=1263
 - 2026.10.28 대상 · 과학기술정보통신부장관상 · 온지붕 · 제3회 미래융합인재 발굴 소프트웨어 챌린지 (일반부) (과학기술정보통신부 · 경산시 · 정보통신기획평가원 · 경산이노베이션아카데미) — 근거: https://www.etnews.com/20261029000100
@@ -85,6 +85,9 @@ I analyze tourism, safety, and welfare data, grounded in mathematics and food & 
 - 2026.11.24 11.24–25 (1박 2일) LOTTE AX CHALLENGE 2026 본선 · LOTTE AX CHALLENGE 2026 · 역할: 개인 참가 · AI 에이전트 개발·현장 시연
 
 ## 보도
+- 2026.11.29 한국영농신문 — [농촌진흥청, 농업 데이터 활용 우수작 11팀 선정…로봇 투입·신품종 판매전략 제안](https://www.youngnong.co.kr/news/articleView.html?idxno=72162)
+  - 2026.11.24 새전북신문 — [2026농산물소득조사·농식품 소비정보 데이터 활용 아이디어 경진대회 열려](https://sjbnews.com/news/news.php?number=893542)
+  - 2026.11.24 농기자재신문 — [2026농산물소득조사·농식품 소비정보 데이터 활용 아이디어 경진대회 성료](https://www.newsam.co.kr/news/article.html?no=44548)
 - 2026.11.26 DKU Today (단국대학교 공식 홈페이지) — [이연수 학생(수학과), 행안부·과기정통부 장관상 2관왕 쾌거](https://www.dankook.ac.kr/web/kor/dku-today?_dku_bbs_web_BbsPortlet_action=view_message&_dku_bbs_web_BbsPortlet_bbsMessageId=188826&p_p_id=dku_bbs_web_BbsPortlet&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
   - 2026.11.19 베리타스알파 — [팀 도달, 제21회 공중화장실 혁신 아이디어 공모전 행정안전부장관상 수상](https://www.veritas-a.com/news/articleView.html?idxno=638145)
   - 2026.11.19 한국화장실협회 — [제17회 한국화장실문화축전 · 제21회 공중화장실 혁신 아이디어 공모전 시상](http://www.toilet.or.kr/board/notice?viewMode=view&page=1&idx=1193)
