@@ -23,7 +23,7 @@ I analyze tourism, safety, and welfare data, grounded in mathematics and food & 
 - [Next Market](https://suya0504.com/projects/next-market/): 결정론적 코드 계산, 62종 모델 실측 기반 AI 근거·반증, 사내 원가 로컬 격리, 공식 실무 문서 4종 100% 검산까지 잇는 해외 진출 의사결정 에이전트 (수상: 최우수상)
 - [사람은 오는데, 왜 머물지 않을까?](https://suya0504.com/projects/tourism-stay-gap/): 이동 조건을 고려한 관광 체류 격차 분석과 지역별 정책 과제 제안 (수상: 우수상 · 한국문화관광연구원장상)
 - [사각119](https://suya0504.com/projects/sagak119/): 화재 취약 거처의 방문 우선순위와 행정 문서 작성 흐름을 설계한 팀 시제품 (수상: 최우수상 · 소방청장상)
-- [너의 교수님은?](https://suya0504.com/projects/your-professor/): 공식 교수 정보로 탐색부터 첫 대화 준비까지 돕는 팀 MVP
+- [너의 교수님은?](https://suya0504.com/projects/your-professor/): 내 관심에 맞는 교수님을 찾고 첫 상담 질문을 준비하는 웹서비스
 - [지금서울](https://suya0504.com/projects/jigeum-seoul/): 방문 전 관광 정보 안내와 재단의 정보 수정 검토 절차 설계 (수상: 대상 · 서울관광재단 대표이사상)
 - [나란히](https://suya0504.com/projects/naranhi/): 10m 격자 분석으로 제안한 공원 이용 안내와 시설 개선 과제 (수상: 최우수상)
 - [성장기업 패턴 유사도 분석](https://suya0504.com/projects/growth-pattern/): 모델 성능의 한계를 짚고, 점수를 기업 탐색 보조지표로 재정의
@@ -64,9 +64,6 @@ I analyze tourism, safety, and welfare data, grounded in mathematics and food & 
 - 2026.08.27 입선 · 달서구청장상 · 달서 미리온(ON) · 2026 달서 전국 대학생 AI활용 아이디어 콘테스트 (대구광역시 달서구) — 근거: https://www.dalseo.daegu.kr/index.do?menu_id=00002729
 - 2026.07.24 우수상 · 2위 · RAILIFT NEXT · 역사 내외 디지털 광고 사업화 및 성과 측정 아이디어 공모전 ((주)비전잇)
 - 2026.05.29 우수상 · 단국대학교 총장상 · 같은 이름, 다른 기억 · 인문학, AI를 만나 지도를 그리다 (단국대학교 HUSS 사업단) — 근거: https://webzine.dankook.ac.kr/news/articleView.html?idxno=1107
-
-## 심사·결과 대기
-- 생산 지속 카드: 과제 제출 완료 · 결과 확인 중
 
 ## 발표
 - 2026.11.10 말잇다 · VOICE MATE 최종심사 · 2026 장애인 분야 해커톤 디지털 포용 분야 (공개 심사) · 역할: 팀 VOICE MATE · 중간심사 발표·기획 참여
