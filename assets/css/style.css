@@ -1925,3 +1925,309 @@ a.hero-badge:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); 
 @media (max-width: 480px) {
   .hero .cta-row .btn-ghost { flex: 1 1 auto; padding-inline: 14px; }
 }
+
+/* ================================================================ v3.19 (2026-12-09): official portfolio PDF alignment pass
+   Aligns surface tone, 3-step ink hierarchy (#13303B / #4C6672 / #7F96A1), tag geometry, PDF CTA prominence,
+   16:9 slide plates, 10-item editorial activity timeline, 21-row award tables, and 390px mobile fold fit. */
+
+:root {
+  --bg: #FAFDFE;
+  --band: #F3F9FB;
+  --muted-2: #5C7682;
+  --header-bg: rgba(250, 253, 254, .86);
+  --shadow-sm: 0 1px 2px rgba(19, 48, 59, .04), 0 3px 10px rgba(19, 48, 59, .035);
+  --shadow-md: 0 8px 22px -6px rgba(29, 111, 150, .10);
+  --section-y: clamp(48px, 5.5vw, 76px);
+  --pdf-btn-meta-bg: rgba(255, 255, 255, .78);
+  --row-stripe: rgba(234, 245, 249, .34);
+  --row-hover: rgba(225, 241, 249, .55);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0D1A20;
+    --band: #102128;
+    --muted-2: #7D99A6;
+    --header-bg: rgba(13, 26, 32, .84);
+    --pdf-btn-meta-bg: rgba(13, 26, 32, .45);
+    --row-stripe: rgba(23, 44, 53, .42);
+    --row-hover: rgba(22, 55, 70, .62);
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0D1A20;
+  --band: #102128;
+  --muted-2: #7D99A6;
+  --header-bg: rgba(13, 26, 32, .84);
+  --pdf-btn-meta-bg: rgba(13, 26, 32, .45);
+  --row-stripe: rgba(23, 44, 53, .42);
+  --row-hover: rgba(22, 55, 70, .62);
+}
+
+/* 1. typography scale, 3-step ink hierarchy, and calmer architectural tag geometry (matches PDF p01/p03/p07/p11) */
+h2 {
+  font-size: clamp(1.625rem, 1.25rem + 1.35vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.28;
+  letter-spacing: -0.025em;
+}
+.kicker { margin-bottom: 8px; letter-spacing: .11em; }
+.section-head { margin-bottom: clamp(22px, 2.8vw, 32px); }
+.section-head .summary { font-size: .9375rem; line-height: 1.7; }
+
+.pill, .now-pill, .th-kind, .tt-chip, .t-count { border-radius: 6px; }
+.pill { padding: 2px 9px; line-height: 1.55; }
+.hero-badge {
+  border-radius: 8px;
+  box-shadow: none;
+  font-weight: 650;
+}
+a.hero-badge:hover { transform: translateY(-1px); box-shadow: var(--shadow-sm); }
+
+/* 2. Portfolio PDF CTA button (.btn-secondary): unmistakable sky-tinted prominence */
+.btn { border-radius: 10px; }
+.btn-secondary {
+  background: var(--sky-soft);
+  color: var(--sky-ink);
+  border-color: var(--sky);
+  font-weight: 700;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .75), 0 4px 12px -6px rgba(29, 111, 150, .24);
+}
+.btn-secondary:hover {
+  background: var(--surface);
+  color: var(--sky-ink);
+  border-color: var(--sky-ink);
+  box-shadow: var(--shadow-md);
+}
+.btn-secondary .meta {
+  display: inline-flex; align-items: center;
+  margin-left: 2px; padding: 1px 7px; border-radius: 6px;
+  background: var(--pdf-btn-meta-bg);
+  color: var(--sky-ink);
+  font-size: .75rem; font-weight: 700; opacity: 1;
+  font-variant-numeric: tabular-nums;
+}
+.contact-card { border-radius: 18px; }
+.contact-card .btn-secondary { border-width: 1.5px; }
+
+/* 3. Case-page slides (발표 자료): framed 16:9 plates on light ground, uncluttered zoom hint, editorial PDF note */
+.figures { gap: 24px 20px; }
+.figure a {
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: 0 1px 2px rgba(19, 48, 59, .06), 0 10px 24px -14px rgba(19, 48, 59, .18);
+  transition: transform .22s var(--ease), border-color .2s, box-shadow .22s var(--ease);
+}
+.figure a:hover {
+  transform: translateY(-2px);
+  border-color: var(--sky);
+  box-shadow: 0 14px 30px -14px rgba(29, 111, 150, .26);
+}
+.figure img { width: 100%; height: 100%; object-fit: contain; }
+.figure .zoom-hint {
+  right: 8px; bottom: 8px;
+  width: 28px; height: 28px; border-radius: 7px;
+  opacity: .58;
+  transition: opacity .18s var(--ease), transform .18s var(--ease);
+}
+.figure .zoom-hint .icon { width: 14px; height: 14px; }
+.figure a:hover .zoom-hint, .figure a:focus-visible .zoom-hint { opacity: 1; transform: scale(1.06); }
+@media (hover: none) { .figure .zoom-hint { opacity: .82; } }
+.figure figcaption {
+  margin-top: 9px; padding-left: 2px;
+  font-size: .8125rem; line-height: 1.5;
+  color: var(--muted-2);
+  font-variant-numeric: tabular-nums;
+}
+.figures + .pdf-note {
+  margin-top: 18px; padding: 11px 15px;
+  border-radius: 8px; border-left: 3px solid var(--sky);
+  background: var(--surface-2);
+  color: var(--muted); font-size: .875rem; line-height: 1.6;
+}
+.figures + .pdf-note a { font-weight: 650; }
+.g-src, .meta-grid dt, .latest-date, .site-footer { color: var(--muted-2); }
+
+/* 4. #experience (10 items): calm hairline editorial ledger-timeline instead of 10 repetitive rounded boxes */
+#experience .timeline {
+  max-width: 980px;
+  gap: 0;
+  border-top: 2px solid var(--text);
+}
+#experience .timeline::before {
+  left: 173px; top: 20px; bottom: 20px;
+  width: 1.5px; background: var(--border);
+}
+#experience .tl-item {
+  grid-template-columns: 132px 32px minmax(0, 1fr);
+  column-gap: 16px;
+  padding: 15px 10px;
+  border-bottom: 1px solid var(--border);
+  transition: background-color .16s;
+}
+@media (hover: hover) {
+  #experience .tl-item:hover { background: var(--row-stripe); }
+}
+#experience .tl-when { padding-top: 3px; }
+#experience .tl-when .tl-date {
+  font-size: .8125rem; font-weight: 650;
+  color: var(--muted-2);
+}
+#experience .tl-item.is-now .tl-when .tl-date { color: var(--mint-ink); }
+#experience .tl-marker {
+  width: 32px; height: 32px; margin-top: 0;
+  font-size: .95rem;
+  background: var(--surface); border: 1px solid var(--border);
+  box-shadow: 0 0 0 4px var(--section-bg);
+}
+#experience .tl-item:first-child .tl-marker { background: var(--surface); border-color: var(--sky); }
+#experience .tl-item.is-now .tl-marker { background: var(--tile-mint); border-color: var(--mint); }
+#experience .tl-content {
+  padding: 0; border: 0; border-radius: 0;
+  background: transparent; box-shadow: none; transform: none;
+}
+@media (hover: hover) {
+  #experience .tl-content:hover { border-color: transparent; box-shadow: none; transform: none; }
+}
+#experience .tl-item.is-now {
+  background: linear-gradient(90deg, transparent 0%, var(--mint-soft) 14%, var(--mint-soft) 100%);
+  border-bottom-color: var(--mint);
+}
+#experience .tl-item.is-now .tl-content { border: 0; background: transparent; }
+#experience .tl-content h3 {
+  font-size: 1.03125rem; font-weight: 700; line-height: 1.4; letter-spacing: -0.015em;
+}
+#experience .tl-org { margin-top: 2px; font-size: .875rem; color: var(--muted); }
+#experience .tl-desc { margin-top: 5px; font-size: .9rem; line-height: 1.6; color: var(--muted); }
+#experience .tl-links { margin-top: 4px; font-size: .875rem; }
+@media (max-width: 720px) {
+  #experience .timeline::before { left: 19px; top: 18px; bottom: 18px; }
+  #experience .tl-item {
+    grid-template-columns: 32px minmax(0, 1fr);
+    column-gap: 12px;
+    padding: 13px 4px;
+  }
+  #experience .tl-when { grid-column: 2; grid-row: 1; text-align: left; padding: 0 0 3px; }
+  #experience .tl-marker { grid-column: 1; grid-row: 1 / span 2; margin-top: 1px; }
+  #experience .tl-content { grid-column: 2; }
+  #experience .tl-item.is-now {
+    margin-inline: -6px;
+    padding-inline: 10px;
+    border-radius: 8px;
+    background: var(--mint-soft);
+  }
+}
+
+/* 5. Awards summary tiles & 21-row tables (index .award-brief + awards.html .award-table) */
+.peak {
+  padding: 18px 20px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--sky);
+  background: var(--surface);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  box-shadow: var(--shadow-sm);
+}
+.peak.t-mint { border-top-color: var(--mint); }
+.peak::after { opacity: .38; }
+.peak-n b { font-size: clamp(2rem, 1.6rem + 1.4vw, 2.6rem); }
+.peak-names { font-size: .84rem; color: var(--muted); }
+
+.award-brief {
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--text);
+  border-radius: 0 0 14px 14px;
+  box-shadow: var(--shadow-sm);
+}
+.award-brief thead th {
+  padding: 12px 16px 10px;
+  color: var(--muted-2);
+  font-size: .75rem; letter-spacing: .04em;
+  background: var(--surface-2);
+}
+.award-brief td { padding: 10px 16px; line-height: 1.5; }
+.award-brief tbody tr:nth-child(even) td { background: var(--row-stripe); }
+.award-brief tbody tr:hover td { background: var(--row-hover); }
+.award-brief .b-date { color: var(--muted-2); font-weight: 600; }
+.award-brief .b-prize .pill { font-size: .78rem; }
+.b-comp-name a { font-weight: 650; }
+.b-proj {
+  margin-left: 8px; padding: 1px 7px; border-radius: 6px;
+  border: 0; background: var(--surface-2); color: var(--sky-ink);
+  font-size: .75rem; font-weight: 650; line-height: 1.6;
+}
+.award-brief tbody tr:hover .b-proj { background: var(--surface); color: var(--sky-ink); }
+
+.table-wrap {
+  padding: 0 20px 10px;
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--text);
+  border-radius: 0 0 14px 14px;
+  box-shadow: var(--shadow-sm);
+}
+.award-table thead th {
+  padding: 13px 12px 10px;
+  color: var(--muted-2);
+  font-size: .75rem; letter-spacing: .04em;
+}
+.award-table td { padding: 11px 12px; line-height: 1.55; }
+.award-table .month-row th {
+  padding: 18px 12px 7px;
+  border-bottom: 1.5px solid var(--sky);
+  background: linear-gradient(90deg, var(--surface-2) 0%, transparent 58%);
+  font-size: .875rem; font-weight: 800; letter-spacing: .02em;
+}
+.award-table tbody tr:not(.month-row):hover td { background: var(--row-stripe); }
+.award-table .award-name { font-weight: 700; }
+.award-table .org { margin-top: 2px; font-size: .8125rem; color: var(--muted-2); }
+.award-table .org a { color: var(--muted-2); }
+
+@media (max-width: 720px) {
+  .award-brief {
+    padding: 0 14px;
+    border-radius: 0 0 12px 12px;
+  }
+  .award-brief tbody tr { padding: 12px 0; }
+  .award-brief tbody tr:nth-child(even) td { background: transparent; }
+  .award-brief .b-comp { margin-top: 6px; font-size: .9rem; line-height: 1.5; }
+  .b-proj { margin: 5px 0 0; }
+  .table-wrap { padding: 0; border: 0; border-top: 0; border-radius: 0; box-shadow: none; }
+  .award-table tbody tr:not(.month-row) { padding: 14px 15px 10px; border-radius: 12px; }
+  .award-table td[data-label]::before { color: var(--muted-2); }
+}
+
+/* 6. Mobile 390px: zero horizontal overflow + key hero info & primary CTA comfortably above the fold */
+@media (max-width: 480px) {
+  .hero { padding-block: 16px 32px; }
+  .hero-grid { gap: 10px; }
+  .hero-visual { padding-block: 2px 0; }
+  .stage { width: 120px; }
+  .portrait { padding: 4px; }
+  .hero-greeting { font-size: .9375rem; }
+  .hero-name { margin-top: 2px; font-size: 2.25rem; line-height: 1.1; }
+  .hero-role { margin-top: 6px; font-size: 1.03125rem; line-height: 1.4; }
+  .hero-badges { margin-top: 11px; gap: 5px; }
+  .hero-badge {
+    min-height: 27px; padding: 2px 9px;
+    font-size: .73rem; line-height: 1.3;
+  }
+  .hero-badge .emoji { font-size: .92rem; }
+  .hero-edu { margin-top: 10px; font-size: .84rem; line-height: 1.45; gap: 6px; }
+  .hero-lead { margin-top: 14px; font-size: 1.125rem; line-height: 1.38; }
+  .hero-desc { margin-top: 6px; font-size: .9rem; line-height: 1.55; }
+  .hero-desc p + p { margin-top: 3px; }
+  .cta-row { margin-top: 16px; gap: 8px; }
+  .cta-row .btn { min-height: 44px; font-size: .9rem; }
+  .hero .cta-row .btn-secondary { flex-basis: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .figure a:hover, .figure a:hover .zoom-hint { transform: none; }
+}
+
+/* v3.19 hero: four CTAs (with the new PDF button) stay on one line on wide screens */
+@media (min-width: 1200px) {
+  .hero .cta-row { gap: 8px; }
+  .hero .cta-row .btn { padding-inline: 14px; }
+}
