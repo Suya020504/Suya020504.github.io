@@ -20,31 +20,31 @@ I analyze tourism, safety, and welfare data, grounded in mathematics and food & 
 - [Tistory](https://suya0504.tistory.com/)
 
 ## 프로젝트
-- [Next Market](https://suya0504.com/projects/next-market/): 현지 판매가에서 원가를 역산해 수출할 나라와 제품을 고르는 K-푸드 AI 서비스 (수상: 최우수상)
-- [심토 질산은 염류로, 생물 기능은 pH로](https://suya0504.com/projects/soil-signals/): 겉흙 검사 결과로 아래흙의 질산을 추가로 검사할 곳을 선별한 연구 (수상: 우수상 · 국립농업과학원장상)
-- [너의 교수님은?](https://suya0504.com/projects/your-professor/): 관심 분야에 맞는 교수님 세 명을 비교하고 첫 상담 질문을 준비하는 서비스
-- [온지붕](https://suya0504.com/projects/on-jibung/): 건축물대장의 지붕 표기를 다시 읽어 슬레이트 주택 후보와 방문 순서를 보여 주는 서비스 (수상: 대상 · 과학기술정보통신부장관상)
-- [올팍 이동예보](https://suya0504.com/projects/olpark-forecast/): 올림픽공원 공연일에 차를 가져갈지 판단하도록 주차 수요와 귀가 정보를 함께 보여 주는 서비스
-- [ModelPort Lite](https://suya0504.com/projects/modelport-lite/): 부서 예산을 확인하고 반복 질문에는 저장한 답을 돌려주는 AI 게이트웨이
-- [필지 블랙박스](https://suya0504.com/projects/pilji-blackbox/): 안양시 건물의 현장조사 순위를 정하고 필지별 이력과 처분 공문 초안을 보여 주는 시제품 (수상: 최우수상 · 안양시장상)
-- [생산 지속 카드](https://suya0504.com/projects/production-card/): 10년간의 식품 생산 기록을 연결해 간편식 신제품이 몇 년 뒤에도 생산되는지 비교하는 서비스
-- [사람은 오는데, 왜 머물지 않을까?](https://suya0504.com/projects/tourism-stay-gap/): 여행 목적과 이동 시간을 고려해도 숙박률이 기대보다 낮은 지역과 점검 과제를 찾은 분석 (수상: 우수상 · 한국문화관광연구원장상)
-- [사각119](https://suya0504.com/projects/sagak119/): 소화기와 감지기 보급 명단에서 빠진 거처의 방문 순위를 정하고 점검 명부를 만드는 시제품 (수상: 최우수상 · 소방청장상)
-- [지금서울](https://suya0504.com/projects/jigeum-seoul/): 여행자는 방문 전에 운영 정보를 확인하고 재단은 누락된 안내를 검토할 수 있게 한 서비스 설계 (수상: 대상 · 서울관광재단 대표이사상)
-- [나란히](https://suya0504.com/projects/naranhi/): 서울어린이대공원에서 유모차 대여소가 멀거나 그늘이 적은 구역을 찾아 개선안을 제안한 분석 (수상: 최우수상)
-- [성장기업 패턴 유사도 분석](https://suya0504.com/projects/growth-pattern/): 기업 데이터로 예측한 점수의 오차와 설명력을 확인하고 비슷한 기업을 찾는 데 활용한 분석
-- [다봄](https://suya0504.com/projects/dabom/): 기존 '다봄' 서비스의 가격 비교 기능을 개선하는 규칙 기반 프로토타입 (수상: 심층제안 최우수상 · 축산물품질평가원장상)
-- [트랙제 자가진단](https://suya0504.com/projects/track-diagnosis/): 수강한 과목을 입력하면 다섯 트랙의 이수 현황과 남은 과목을 비교해 주는 학기 계획 웹 앱
-- [같은 이름, 다른 기억](https://suya0504.com/projects/same-name-memory/): 지명 하나로 여러 지역의 맥락을 비교하고 공식 기록과 AI 해석을 구분한 지도 (수상: 우수상 · 단국대학교 총장상)
-- [바람의 지도](https://suya0504.com/projects/wind-map/): 바깥놀이 전 대기질 확인 시점과 담당자 승인 절차 설계 (수상: 장려상 · 충북인공지능산업협회장상)
-- [Startup Fit AI](https://suya0504.com/projects/startup-fit-ai/): 창업 준비 상태와 보완 과제를 살펴보는 진단 서비스 설계
-- [달서 미리온(ON)](https://suya0504.com/projects/mirion/): 지역 집계와 개인 상담을 분리하고 AI 해석을 규칙으로 다시 확인하는 공공서비스 설계 (수상: 입선 · 달서구청장상)
-- [179 수요지도](https://suya0504.com/projects/demand-map-179/): 북한 179개 시·군의 생활 지표와 보도 내용을 비교해 협력 사업 후보지를 찾는 지도 (수상: 우수상)
-- [닿지 않는 돌봄](https://suya0504.com/projects/goyang-care/): 돌봄이 필요한 주민의 서비스 접근성과 이동 병목 진단
-- [산촌 순환지수(FCI)](https://suya0504.com/projects/fci-ieumsup/): 산촌의 방문·공급 지표로 지역별 정책 과제를 제안한 시범 분석 (수상: 장려상 · 한국임업진흥원장상)
-- [말잇다 · VOICE MATE](https://suya0504.com/projects/malitda/): 학생이 음성인식 결과를 읽고 직접 고친 뒤 원하는 문장만 전달하는 의사소통 앱 (수상: 입선)
-- [NO LOGO REMIX](https://suya0504.com/projects/no-logo-remix/): 브랜드는 숨기고 기술을 발견하게 하는 참여형 전시 팝업
-- [상상해봐 · 2047년에서 온 편지](https://suya0504.com/projects/letter-2047/): 2047년의 동문이 2027년 신입생이던 자신에게 보내는 편지로, AI와 함께 배우는 대학을 그린 3분 AI 영상
+- [Next Market](https://suya0504.com/projects/next-market/): 현지 판매가에서 유통 비용을 빼고 K-푸드 수출 후보국과 제품을 비교하는 AI 도구 (수상: 최우수상)
+- [심토 질산은 염류로, 생물 기능은 pH로](https://suya0504.com/projects/soil-signals/): 온실의 겉흙 검사만으로 아래흙의 질산을 추가로 확인할 지점을 선별한 연구 (수상: 우수상 · 국립농업과학원장상)
+- [너의 교수님은?](https://suya0504.com/projects/your-professor/): 관심 분야에 맞는 교수님의 연구와 수업을 비교하고 첫 상담 질문을 준비하는 서비스
+- [온지붕](https://suya0504.com/projects/on-jibung/): 건축물대장의 지붕 표기를 분석해 슬레이트 주택 후보와 방문 순서를 보여 주는 서비스 (수상: 대상 · 과학기술정보통신부장관상)
+- [올팍 이동예보](https://suya0504.com/projects/olpark-forecast/): 올림픽공원 관객이 공연별 주차 수요와 출차가 몰리는 시간을 확인하는 웹서비스
+- [ModelPort Lite](https://suya0504.com/projects/modelport-lite/): 부서별 AI 예산을 관리하고 반복 질문의 응답 시간과 비용을 줄이는 게이트웨이
+- [필지 블랙박스](https://suya0504.com/projects/pilji-blackbox/): 조사할 건물의 순위를 정하고 필지 이력과 처분 공문 초안을 연결한 안양시 행정 시제품 (수상: 최우수상 · 안양시장상)
+- [생산 지속 카드](https://suya0504.com/projects/production-card/): 간편식 신제품이 3년 뒤에도 생산됐는지 품목별로 추적하는 식품 이력 조회 서비스
+- [사람은 오는데, 왜 머물지 않을까?](https://suya0504.com/projects/tourism-stay-gap/): 여행 목적과 이동 시간을 고려해도 숙박률이 기대보다 낮은 지역을 찾은 분석 (수상: 우수상 · 한국문화관광연구원장상)
+- [사각119](https://suya0504.com/projects/sagak119/): 소화기와 감지기 보급을 위해 화재에 취약한 거처의 방문 순서를 정하는 시제품 (수상: 최우수상 · 소방청장상)
+- [지금서울](https://suya0504.com/projects/jigeum-seoul/): 여행자는 방문 전 운영 시간을 확인하고 재단은 안내 누락을 점검하는 서비스 기획 (수상: 대상 · 서울관광재단 대표이사상)
+- [나란히](https://suya0504.com/projects/naranhi/): 유모차 대여소까지의 거리와 시간대별 그늘로 공원 이용이 불편한 구간을 찾은 분석 (수상: 최우수상)
+- [성장기업 패턴 유사도 분석](https://suya0504.com/projects/growth-pattern/): 기업별 예측 오차를 분석해 성공 가능성 점수의 용도를 유사 기업 탐색으로 좁힌 연구
+- [다봄](https://suya0504.com/projects/dabom/): 축산물 가격이 평소보다 높은지와 최근에 올랐는지를 나눠 보여 주는 가격표 (수상: 심층제안 최우수상 · 축산물품질평가원장상)
+- [트랙제 자가진단](https://suya0504.com/projects/track-diagnosis/): 이수 과목을 입력하면 다섯 트랙의 남은 학점을 비교하고 다음 학기 수업을 짜는 웹 앱
+- [같은 이름, 다른 기억](https://suya0504.com/projects/same-name-memory/): 같은 지명을 가진 여러 지역의 유래와 생활사를 지도에서 비교하는 웹 서비스 (수상: 우수상 · 단국대학교 총장상)
+- [바람의 지도](https://suya0504.com/projects/wind-map/): 바깥놀이 전 교사가 대기질과 다음 확인 시각을 살펴보는 지도·알림 시제품 (수상: 장려상 · 충북인공지능산업협회장상)
+- [Startup Fit AI](https://suya0504.com/projects/startup-fit-ai/): 예비창업자가 사업계획서에서 근거가 부족한 부분을 찾고 상담을 준비하는 서비스
+- [달서 미리온(ON)](https://suya0504.com/projects/mirion/): 복지 안내가 필요한 지역을 찾고 주민과 지원 조건을 함께 확인하는 상담 서비스 기획 (수상: 입선 · 달서구청장상)
+- [179 수요지도](https://suya0504.com/projects/demand-map-179/): 북한 179개 시·군의 생활 여건과 개발 계획을 대조해 협력 사업 후보를 찾는 지도 (수상: 우수상)
+- [닿지 않는 돌봄](https://suya0504.com/projects/goyang-care/): 고양시 44개 동에서 돌봄 시설까지 가는 길을 비교해 현장조사 후보를 좁힌 정책 대시보드
+- [산촌 순환지수(FCI)](https://suya0504.com/projects/fci-ieumsup/): 산촌 43곳의 휴양림 방문과 임산물 생산을 비교해 지역별 지원 과제를 나눈 분석 (수상: 장려상 · 한국임업진흥원장상)
+- [말잇다 · VOICE MATE](https://suya0504.com/projects/malitda/): 아동이 말하거나 그림 카드를 고른 뒤 교사에게 전할 문장을 확인할 수 있는 앱 (수상: 입선)
+- [NO LOGO REMIX](https://suya0504.com/projects/no-logo-remix/): 기업명을 가린 기술 카드로 관심 부스를 찾고 현장 체험을 아이디어로 남기는 전시 서비스
+- [상상해봐 · 2047년에서 온 편지](https://suya0504.com/projects/letter-2047/): 2047년의 선배가 신입생 시절의 자신에게 보내는 편지로 그린 AI와 대학 생활
 
 ## 수상 (22건)
 - 2026.12.11 우수상 · 국립농업과학원장상 · 심토 질산은 염류로, 생물 기능은 pH로 · 2026년 농업환경 공공데이터 활용 친환경농업 논문 경진대회 (농촌진흥청 국립농업과학원 · 한국유기농업학회) — 근거: https://www.digitalorganic.net/news/articleView.html?idxno=48904
@@ -74,10 +74,10 @@ I analyze tourism, safety, and welfare data, grounded in mathematics and food & 
 - 2026.12.11 심토 질산은 염류로, 생물 기능은 pH로 · 2026년 농업환경 공공데이터 활용 친환경농업 논문 경진대회 · 역할: 단독 연구·현장 발표
 - 2026.11.10 말잇다 · VOICE MATE 최종심사 · 2026 장애인 분야 해커톤 디지털 포용 분야 (공개 심사) · 역할: 팀 VOICE MATE · 중간심사 발표·기획 참여
 - 2026.10.30 필지 블랙박스 최종심사 발표 · 2026 안양시 공공데이터·AI 활용 대학생 경진대회 · 역할: 팀 도달 · 최종 발표자료·시연 영상 제작
-- 2026.10.28 「온지붕」 본선 발표 · 제3회 미래융합인재 발굴 소프트웨어 챌린지 (대구) · 역할: 3인 팀 참가
+- 2026.10.28 「온지붕」 본선 발표 · 제3회 미래융합인재 발굴 소프트웨어 챌린지 (대구) · 역할: 도달 팀원 · 공동 출품 및 데이터 분석
 - 2026.10.16 179 수요지도 본선 발표 · AI기반 지속 가능한 통일 아이디어 공모전 · 고려대학교 세종캠퍼스 통일교육선도대학 사업단 · 역할: 팀 도달 · 본선 발표자료 제작·질의응답
 - 2026.09.17 사람은 오는데, 왜 머물지 않을까? 본선 포스터 발표 · 2026 관광데이터 분석 포스터 공모전 · 한국문화관광연구원 · 역할: 팀장 · 현장 포스터 설명(약 2시간)
-- 2026.09.09 나란히 본선 발표 · 2026 서울어린이대공원 AI기반 서비스 아이디어 공모전 · 서울시설공단 · 역할: 팀장 · 본선 발표 조율·대본 수정·질의응답 정리
+- 2026.09.09 나란히 본선 발표 · 2026 서울어린이대공원 AI기반 서비스 아이디어 공모전 · 서울시설공단 · 역할: 본선 발표자료·대본 작성 및 현장 발표
 - 2026.09.08 결과 발표 바람의 지도 발표평가 · 제13회 전국 ICT융합 공모전 · 충북과학기술혁신원 · 충북인공지능산업협회 · 역할: 팀 대표·PM
 - 2026.08.31 너의 교수님은? 데모데이 발표 · 커널아카데미 대학생 AI 크루 UNIKER 1기 · 데이원컴퍼니 · 역할: 팀 트리온 팀장·PM · 데모 시나리오·최종 발표
 - 2026.08.20 산촌 순환지수(FCI) 본선 발표 · 2026 임업통계 활용 경진대회 (아이디어 부문) · 산림청 · 한국임업진흥원 · 역할: 팀 이음숲 · 발표·대본·예상 질문 준비

@@ -2800,3 +2800,32 @@ h2 {
   .case-overview .g-frame { padding:12px; }
   .case-hero .contrib { padding:16px; }
 }
+
+/* Project briefs: keep each outcome next to its data and limitations. */
+.case-hero .case-jump .icon, .meta-grid .mini-links .icon { width:1em; height:1em; }
+.case-hero .case-jump { color:var(--text); background:var(--surface); }
+.case-hero .case-jump:hover { color:var(--sky-ink); border-color:var(--sky); }
+.case-section .case-question {
+  max-width:32em; font-size:clamp(1.2rem,1.7vw,1.47rem);
+  line-height:1.43; font-weight:730; letter-spacing:-.029em; text-wrap:balance;
+}
+.case-question + .prose { margin-top:11px; }
+.case-basis { margin:0 0 15px; color:var(--muted); font-size:.925rem; max-width:var(--measure); }
+.case-section .kpi-value { font-size:clamp(1.2rem,1.8vw,1.46rem); margin-block:4px; }
+.case-section .kpi-label { color:var(--text); font-weight:630; font-size:.9rem; }
+.case-section .kpi-note { font-size:.826rem; }
+.case-section .kpi { padding:15px 16px; }
+.case-section .kpis { grid-template-columns:repeat(auto-fit,minmax(min(100%,196px),1fr)); }
+.case-takeaway, .case-limits { max-width:var(--measure); }
+.case-takeaway { font-weight:650; letter-spacing:-.012em; }
+.case-limits { margin-top:10px; color:var(--muted); }
+.case-content .steps-list, .case-content .bullets { gap:13px; }
+.case-content .decision.no-tag { background:transparent; border:none; padding:0 0 0 18px; position:relative; }
+.case-content .decision.no-tag::before { content:""; position:absolute; left:0; top:.68em; height:6px; width:6px; border-radius:50%; background:var(--mint-ink); }
+@media (max-width:700px) {
+  .case-section .kpis { grid-template-columns:minmax(0,1fr); }
+  .case-section .kpi { padding:12px 14px; }
+  .case-section .kpi-value { margin-block:3px; }
+  .case-hero .link-row { gap:6px; }
+  .case-hero .link-row .link-chip { padding-inline:11px; font-size:.875rem; }
+}
