@@ -214,45 +214,101 @@
     revealEls.forEach(function (el) { rio.observe(el); });
   }
 
-  /* ---------- slide figure zoom via <dialog> (links still open the image without JS) ---------- */
-  var dlg = doc.querySelector('[data-zoom-dialog]');
-  if (dlg && typeof dlg.showModal === 'function') {
+  /* Full images open fitted to the available space. Links still work without dialog support. */
+  (function () {
+    var dlg = doc.querySelector('[data-zoom-dialog]');
+    if (!dlg || typeof dlg.showModal !== 'function') return;
     var stage = dlg.querySelector('[data-zoom-stage]');
-    var cap = dlg.querySelector('[data-zoom-caption]');
-    var closeBtn = dlg.querySelector('[data-zoom-close]');
-    var opener = null;
-    doc.addEventListener('click', function (e) {
-      var a = e.target.closest ? e.target.closest('[data-zoom]') : null;
-      if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-      e.preventDefault();
-      opener = a;
-      var thumb = a.querySelector('img');
-      var img = doc.createElement('img');
-      img.src = a.getAttribute('href');
-      img.alt = thumb ? thumb.alt : '';
-      img.decoding = 'async';
-      // natural size (data-w / data-h): reserves the space before the file arrives and caps the zoom at 100%
-      var w = parseInt(a.getAttribute('data-w'), 10), h = parseInt(a.getAttribute('data-h'), 10);
-      if (w > 0 && h > 0) {
-        img.width = w; img.height = h;
-        img.style.setProperty('--zw', w + 'px');
-        img.style.setProperty('--zh', h + 'px');
+    var caption = dlg.querySelector('#zoom-caption, [data-zoom-caption]');
+    var close = dlg.querySelector('[data-zoom-close]');
+    var toggle = dlg.querySelector('[data-zoom-toggle]');
+    var original = dlg.querySelector('[data-zoom-open]');
+    var prev = dlg.querySelector('[data-zoom-prev]'), next = dlg.querySelector('[data-zoom-next]');
+    var count = dlg.querySelector('[data-zoom-count]');
+    var opener, image, items = [], index = 0;
+    if (!stage || !caption || !close) return;
+    caption.setAttribute('aria-live', 'polite');
+    stage.setAttribute('aria-label', '이미지 보기');
+    stage.setAttribute('role', 'region');
+
+    function setZoom(on, point) {
+      dlg.classList.toggle('is-zoomed', on);
+      stage.tabIndex = on ? 0 : -1;
+      if (toggle) {
+        toggle.textContent = on ? '전체 보기' : '확대';
+        toggle.setAttribute('aria-label', on ? '이미지 전체 보기' : '이미지 확대');
       }
-      stage.textContent = '';
-      stage.appendChild(img);
-      if (cap) cap.textContent = a.getAttribute('data-caption') || '';
+      // Preserve the selected part of a fitted image when switching to original pixels.
+      stage.scrollLeft = point ? point.x * image.offsetWidth - stage.clientWidth / 2 : 0;
+      stage.scrollTop = point ? point.y * image.offsetHeight - stage.clientHeight / 2 : 0;
+    }
+    function show(i) {
+      index = (i + items.length) % items.length;
+      var link = items[index], thumbnail = link.querySelector('img');
+      var label = link.getAttribute('data-caption') || (thumbnail && thumbnail.alt) || '이미지';
+      image = doc.createElement('img');
+      image.alt = (thumbnail && thumbnail.alt) || label;
+      image.decoding = 'async';
+      var w = Number(link.dataset.w), h = Number(link.dataset.h);
+      if (w > 0 && h > 0) { image.width = w; image.height = h; }
+      image.src = link.href;
+      stage.replaceChildren(image);
+      caption.textContent = label;
+      caption.scrollTop = 0;
+      if (original) {
+        original.href = link.href;
+        original.target = '_blank';
+        original.rel = 'noopener noreferrer';
+      }
+      if (count) count.textContent = (index + 1) + ' / ' + items.length;
+      var controls = dlg.querySelector('.zoom-controls');
+      if (controls) controls.hidden = items.length < 2;
+      if (prev) prev.disabled = items.length < 2;
+      if (next) next.disabled = items.length < 2;
+      setZoom(false);
+    }
+    doc.addEventListener('click', function (e) {
+      var docTarget = e.target.closest && e.target.closest('a[data-show-doc]');
+      var link = docTarget ? doc.querySelector('#case-originals a[data-zoom]') :
+        e.target.closest && e.target.closest('a[data-zoom]');
+      if (!link || dlg.open || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+      e.preventDefault();
+      opener = docTarget || link;
+      items = toArray(doc.querySelectorAll('a[data-zoom]')).filter(function (item) {
+        return item.dataset.zoomGroup === link.dataset.zoomGroup;
+      });
+      show(items.indexOf(link));
       dlg.showModal();
       root.classList.add('no-scroll');
-      if (closeBtn) closeBtn.focus();
+      close.focus({preventScroll: true});
+    });
+    if (toggle) toggle.addEventListener('click', function () { setZoom(!dlg.classList.contains('is-zoomed')); });
+    stage.addEventListener('click', function (e) {
+      if (e.target !== image) return;
+      var rect = image.getBoundingClientRect(), on = !dlg.classList.contains('is-zoomed');
+      setZoom(on, on ? {x: (e.clientX - rect.left) / rect.width, y: (e.clientY - rect.top) / rect.height} : null);
+    });
+    if (prev) prev.addEventListener('click', function () { show(index - 1); });
+    if (next) next.addEventListener('click', function () { show(index + 1); });
+    dlg.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { e.stopPropagation(); return; } // native dialog cancel
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey || items.length < 2) return;
+      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+      if (e.target === stage && stage.scrollWidth > stage.clientWidth) return;
+      e.preventDefault();
+      show(index + (e.key === 'ArrowLeft' ? -1 : 1));
     });
     dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-    if (closeBtn) closeBtn.addEventListener('click', function () { dlg.close(); });
+    close.addEventListener('click', function () { dlg.close(); });
     dlg.addEventListener('close', function () {
+      if (dlg.open) return;
       root.classList.remove('no-scroll');
-      stage.textContent = '';
-      if (opener) opener.focus();
+      stage.replaceChildren();
+      if (opener && opener.isConnected) opener.focus({preventScroll: true});
+      image = opener = null;
+      items = [];
     });
-  }
+  })();
 
   /* ---------- header shadow + back-to-top ---------- */
   var toTop = doc.querySelector('[data-to-top]');
