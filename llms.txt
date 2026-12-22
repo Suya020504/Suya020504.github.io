@@ -8,7 +8,7 @@ I analyze tourism, safety, and welfare data, grounded in mathematics and food & 
 
 - 사이트: https://suya0504.com/
 - 이메일: shuai020504@naver.com
-- 학력: 단국대학교 · 수학과 · 식품자원경제학과 복수전공 · 2024 – 2027.02 (졸업 예정)
+- 학력: 단국대학교 · 수학과 · 식품자원경제학과 복수전공 · AX 클라우드 마이크로전공 수강 · 2024 – 2027.02 (졸업 예정)
 - Education: Dankook University · B.S. candidate, Mathematics and Food & Resource Economics (double major) · expected graduation: February 2027
 - 최종 업데이트: 2026-12-22
 
@@ -22,7 +22,7 @@ I analyze tourism, safety, and welfare data, grounded in mathematics and food & 
 ## 프로젝트
 - [Next Market](https://suya0504.com/projects/next-market/): 현지 판매가에서 유통 비용을 빼고 K-푸드 수출 후보국과 제품을 비교하는 AI 도구 (수상: 최우수상)
 - [심토 질산은 염류로, 생물 기능은 pH로](https://suya0504.com/projects/soil-signals/): 공공 토양 데이터를 지번 결합해 겉흙 EC·pH로 심토 질산과 생물 기능을 진단하는 2축 처방 논문 (수상: 우수상 · 국립농업과학원장상)
-- [너의 교수님은?](https://suya0504.com/projects/your-professor/): 단국대 공식 수업·강의계획서·KCI 논문 근거로 교수님을 비교하고, 피코 맞춤 인터뷰·상담 준비표·성장지도로 첫 상담을 준비하는 AI 웹서비스 (수상: 최우수상)
+- [너의 교수님은?](https://suya0504.com/projects/your-professor/): 단국대 공식 수업·강의계획서·KCI 논문 근거로 교수님을 비교·상담 준비하는 교내 연계 AX 웹서비스 (수상: 최우수상 · 교내 서비스 연계)
 - [온지붕](https://suya0504.com/projects/on-jibung/): 건축물대장의 지붕 표기를 분석해 슬레이트 주택 후보와 방문 순서를 보여 주는 서비스 (수상: 대상 · 부총리 겸 과학기술정보통신부장관상)
 - [올팍 이동예보](https://suya0504.com/projects/olpark-forecast/): 올림픽공원 관객이 공연별 주차 수요와 출차가 몰리는 시간을 확인하는 웹서비스
 - [ModelPort Lite](https://suya0504.com/projects/modelport-lite/): 부서별 AI 예산을 관리하고 반복 질문의 응답 시간과 비용을 줄이는 게이트웨이
@@ -47,7 +47,7 @@ I analyze tourism, safety, and welfare data, grounded in mathematics and food & 
 - [상상해봐 · 2047년에서 온 편지](https://suya0504.com/projects/letter-2047/): 2047년의 선배가 신입생 시절의 자신에게 보내는 편지로 그린 AI와 대학 생활
 
 ## 수상 (24건)
-- 2026.12.22 최우수상 · 너의 교수님은? · 2026학년도 CTL Membership 역량공모전 (팀 부문) (단국대학교 교육혁신원 교수학습개발센터) — 근거: https://www.dankook.ac.kr/web/kor/-390?p_p_id=dku_bbs_web_BbsPortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_dku_bbs_web_BbsPortlet_action=view_message&_dku_bbs_web_BbsPortlet_bbsMessageId=188008
+- 2026.12.22 최우수상 · 교내 서비스 연계 · 너의 교수님은? · 2026학년도 단국대 AX 솔루션 대회 (CTL Membership 역량공모전 · 팀 부문) (단국대학교 교육혁신원 교수학습개발센터) — 근거: https://www.dankook.ac.kr/web/kor/-390?p_p_id=dku_bbs_web_BbsPortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_dku_bbs_web_BbsPortlet_action=view_message&_dku_bbs_web_BbsPortlet_bbsMessageId=188008
 - 2026.12.11 우수상 · 국립농업과학원장상 · 심토 질산은 염류로, 생물 기능은 pH로 · 2026년 농업환경 공공데이터 활용 친환경농업 논문 경진대회 (농촌진흥청 국립농업과학원 · 한국유기농업학회) — 근거: https://www.digitalorganic.net/news/articleView.html?idxno=48904
 - 2026.11.25 최우수상 · Next Market · LOTTE AX CHALLENGE 2026 (롯데지주 · 롯데웰푸드 (OpenAI 협력))
 - 2026.11.20 우수상 · 수영구청장상 · 골목 교실 · 2026 수영 전국 로컬 콘텐츠 개발 경진대회 (부산광역시 수영구) — 근거: https://www.eutimes.co.kr/news/articleView.html?idxno=1616
